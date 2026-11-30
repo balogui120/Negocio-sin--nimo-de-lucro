@@ -1,0 +1,15 @@
+services:
+  mariadb:
+    image: mariadb:11
+    container_name: mi-mariadb
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: mi_password_secreto
+      MARIADB_DATABASE: stop_bullying_data
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadata:/var/lib/mysql
+
+volumes:
+  mariadata:

@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: mi-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: mi_password_secreto
+      POSTGRES_DB: stop_bullying_data
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  mariadb:
+    image: mariadb:11
+    container_name: mi-mariadb
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: mi_password_secreto
+      MARIADB_DATABASE: stop_bullying_data
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadata:/var/lib/mysql
+
+  mysql:
+    image: mysql:8.4
+    container_name: mi-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: mi_password_secreto
+      MYSQL_DATABASE: stop_bullying_data
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysqldata:/var/lib/mysql
+
+volumes:
+  pgdata:
+  mariadata:
+  mysqldata:
