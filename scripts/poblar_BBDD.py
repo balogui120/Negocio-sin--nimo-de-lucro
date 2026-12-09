@@ -3,25 +3,24 @@ Script unificado para la población de datos ficticios y coherentes en
 STOP_BULLYING_DATA para MariaDB, MySQL 8.4 y PostgreSQL 17.
 
 ==============================================================================
-PROVIDERS / MÉTODOS DE FAKER UTILIZADOS EN ESTE SCRIPT (12 EN TOTAL):
-1. fake.user_name()               -> Provider: internet  (Nombres de usuario)
-2. fake.unique.email()            -> Provider: internet  (Correos electrónicos ficticios)
-3. fake.sha256()                  -> Provider: misc      (Hashes ficticios de contraseñas)
-4. fake.uuid4()                   -> Provider: misc      (Códigos únicos de participación)
-5. fake.unique.bothify()          -> Provider: base      (Códigos de profesionales y alumnos)
-6. fake.date_between_dates()      -> Provider: date_time (Fechas de registro y planificación)
-7. fake.date_time_between_dates() -> Provider: date_time (Fechas y horas de respuestas/incidencias)
-8. fake.boolean()                 -> Provider: misc      (Respuestas aleatorias Sí/No)
-9. fake.random_int()              -> Provider: base      (Puntuaciones numéricas de encuestas)
-10. fake.random_element()         -> Provider: base      (Selección de un elemento de catálogos)
-11. fake.random_elements()        -> Provider: base      (Selección de múltiples acciones sin repetir)
-12. fake.random_choices()         -> Provider: base      (Selección ponderada de estados/prioridades)
+# PROVIDERS / MÉTODOS DE FAKER UTILIZADOS EN ESTE SCRIPT (11 EN TOTAL):
+# 1. fake.user_name()               -> Provider: internet  (Nombres de usuario)
+# 2. fake.unique.email()            -> Provider: internet  (Correos electrónicos ficticios)
+# 3. fake.sha256()                  -> Provider: misc      (Hashes ficticios de contraseñas)
+# 4. fake.uuid4()                   -> Provider: misc      (Códigos únicos de participación)
+# 5. fake.unique.bothify()          -> Provider: base      (Códigos de profesionales y alumnos)
+# 6. fake.date_between_dates()      -> Provider: date_time (Fechas de registro y planificación)
+# 7. fake.date_time_between_dates() -> Provider: date_time (Fechas y horas de respuestas/incidencias)
+# 8. fake.boolean()                 -> Provider: misc      (Respuestas aleatorias Sí/No)
+# 9. fake.random_int()              -> Provider: base      (Puntuaciones numéricas de encuestas)
+# 10. fake.random_element()         -> Provider: base      (Selección de un elemento de catálogos)
+# 11. fake.random_elements()        -> Provider: base      (Selección de múltiples acciones sin repetir)
 ==============================================================================
 """
 
 import argparse
 from datetime import date, datetime, time, timedelta
-
+import random
 import mysql.connector
 import psycopg2
 from faker import Faker
@@ -356,6 +355,7 @@ def poblar_base_datos(clave_db):
 
     fake = Faker("es_ES")
     Faker.seed()
+    random.seed()
 
     print(f"\n{'=' * 60}")
     print(f"Conectando a {nombre_mostrar} ({info_db['config']['host']}:{info_db['config']['port']})...")
@@ -504,15 +504,15 @@ def poblar_base_datos(clave_db):
                     )
 
         # 10. INCIDENCIAS
-        estados_incidencia = {"Pendiente": 0.20, "En investigación": 0.35, "Resuelta": 0.30, "Cerrada": 0.15}
-        prioridades = {"Baja": 0.15, "Media": 0.40, "Alta": 0.35, "Crítica": 0.10}
-        canales = ["Buzón confidencial", "Formulario web", "Tutoría", "App móvil"]
-        nombres_categorias = list(INCIDENCIAS_MODELO.keys())
+                estados_incidencia = ["Pendiente", "En investigación", "Resuelta", "Cerrada"]
+                prioridades = ["Baja", "Media", "Alta", "Crítica"]
+                canales = ["Buzón confidencial", "Formulario web", "Tutoría", "App móvil"]
+                nombres_categorias = list(INCIDENCIAS_MODELO.keys())
 
-        for _ in range(25):
-            categoria = fake.random_element(nombres_categorias)
-            estado = fake.random_choices(elements=estados_incidencia, length=1)[0]
-            prioridad = fake.random_choices(elements=prioridades, length=1)[0]
+                for _ in range(25):
+                    categoria = fake.random_element(nombres_categorias)
+                    estado = random.choices(estados_incidencia, weights=[20, 35, 30, 15])[0]
+                    prioridad = random.choices(prioridades, weights=[15, 40, 35, 10])[0]
 
             db.ejecutar(
                 """
@@ -526,4 +526,98 @@ def poblar_base_datos(clave_db):
                     fake.random_element(INCIDENCIAS_MODELO[categoria]),
                     estado,
                     prioridad,
-                    fake
+                    fake.random_element(canales),
+                    fake.random_element(ids_institutos),
+                    ids_categorias[categoria],
+                    fake.random_element(ids_responsables),
+                ),
+            )
+
+        # 11. ANALISIS
+        registros_analisis = []
+        tipos_analisis = list(ANALISIS_MODELO.keys())
+        for id_inst in ids_institutos:
+            for _ in range(2):
+                tipo = fake.random_element(tipos_analisis)
+                descripcion, resultado = ANALISIS_MODELO[tipo]
+                periodo = fake.random_element(
+                    ["1er trimestre 2025-2026", "2º trimestre 2025-2026", "1er trimestre 2026-2027"]
+                )
+                id_analisis = db.insertar_y_obtener_id(
+                    "ANALISIS",
+                    "tipo_analisis, descripcion, resultado, fecha_analisis, periodo_analizado, id_instituto",
+                    (
+                        tipo,
+                        descripcion,
+                        resultado,
+                        fecha_hora_aleatoria(fake, date(2026, 1, 1), date.today()),
+                        periodo,
+                        id_inst,
+                    ),
+                )
+                registros_analisis.append((id_analisis, id_inst, tipo))
+
+        # 12. ACCIONES_PREVENTIVAS
+        estados_accion = ["Planificada", "En curso", "Completada", "Evaluada"]
+        for id_analisis, id_inst, tipo_analisis in registros_analisis:
+            acciones_elegidas = fake.random_elements(
+                elements=ACCIONES_POR_ANALISIS[tipo_analisis],
+                length=2,
+                unique=True,
+            )
+            for nombre_accion in acciones_elegidas:
+                fecha_inicio = fecha_aleatoria(fake, date(2026, 1, 1), date.today())
+                estado = fake.random_element(estados_accion)
+                resultado = (
+                    "La actividad se ha realizado y se recomienda valorar su impacto "
+                    "mediante una encuesta de seguimiento."
+                    if estado in ("Completada", "Evaluada")
+                    else None
+                )
+
+                db.ejecutar(
+                    """
+                    INSERT INTO ACCIONES_PREVENTIVAS
+                        (nombre_accion, descripcion, fecha_inicio, fecha_fin,
+                         estado, resultado, id_analisis, id_instituto)
+                    VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+                    """,
+                    (
+                        nombre_accion,
+                        DESCRIPCIONES_ACCION[nombre_accion],
+                        fecha_inicio,
+                        fecha_inicio + timedelta(days=15),
+                        estado,
+                        resultado,
+                        id_analisis,
+                        id_inst,
+                    ),
+                )
+
+        db.commit()
+        print(f"\nPoblación de {nombre_mostrar} completada correctamente:")
+        print(f"  Institutos: {len(ids_institutos)} | Cursos: {len(ids_cursos)} | Clases: {len(ids_clases)}")
+        print(f"  Usuarios: 50 | Encuestas: {len(ids_encuestas)} | Preguntas: {len(ids_encuestas) * len(PREGUNTAS_MODELO)}")
+        print(f"  Respuestas: {len(ids_encuestas) * len(PREGUNTAS_MODELO) * 3} | Incidencias: 25")
+        print(f"  Análisis: {len(registros_analisis)} | Acciones preventivas: {len(registros_analisis) * 2}")
+
+    except Exception as error:
+        db.rollback()
+        print(f"\nERROR en {nombre_mostrar}: no se han guardado los datos: {error}")
+    finally:
+        db.cerrar()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Poblar bases de datos de STOP_BULLYING_DATA.")
+    parser.add_argument(
+        "--db",
+        choices=["all", "mariadb", "mysql", "postgres"],
+        default="all",
+        help="Base de datos a poblar (por defecto: all).",
+    )
+    args = parser.parse_args()
+
+    objetivos = list(DATABASES.keys()) if args.db == "all" else [args.db]
+    for objetivo in objetivos:
+        poblar_base_datos(objetivo)

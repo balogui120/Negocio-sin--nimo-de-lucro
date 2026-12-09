@@ -1,0 +1,949 @@
+{
+    "proyecto": "STOP BULLYING DATA",
+    "base_datos": "MariaDB",
+    "indicador": "Distribución de respuestas de encuestas",
+    "importancia": "Permite estudiar la percepción del alumnado sobre la seguridad y la convivencia, conocer si se observan conductas de acoso y comprobar qué vías de ayuda conoce el alumnado. Los resultados se agrupan y no identifican a participantes individuales.",
+    "numero_de_grupos": 94,
+    "datos": [
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-02-26T20:27:48",
+            "ultima_respuesta": "2026-02-26T20:27:48"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "3",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-02-25T09:06:28",
+            "ultima_respuesta": "2026-02-25T09:06:28"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "4",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-13T12:36:53",
+            "ultima_respuesta": "2026-03-13T12:36:53"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-02-17T15:19:24",
+            "ultima_respuesta": "2026-03-16T13:54:42"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-16T15:04:30",
+            "ultima_respuesta": "2026-03-16T15:04:30"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-03-08T09:05:51",
+            "ultima_respuesta": "2026-03-15T23:38:42"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-09T08:18:53",
+            "ultima_respuesta": "2026-03-09T08:18:53"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-02T19:41:26",
+            "ultima_respuesta": "2026-03-02T19:41:26"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-05T06:45:16",
+            "ultima_respuesta": "2026-03-05T06:45:16"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Disponer de un canal confidencial para pedir ayuda.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-05T11:47:04",
+            "ultima_respuesta": "2026-03-05T11:47:04"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "5",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-05-24T19:30:04",
+            "ultima_respuesta": "2026-06-04T02:34:29"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "1",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-14T17:57:02",
+            "ultima_respuesta": "2026-05-14T17:57:02"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-05-17T05:19:23",
+            "ultima_respuesta": "2026-05-22T18:09:24"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-27T13:25:33",
+            "ultima_respuesta": "2026-05-27T13:25:33"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-25T23:12:25",
+            "ultima_respuesta": "2026-05-25T23:12:25"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un tutor o tutora",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-06T06:49:50",
+            "ultima_respuesta": "2026-06-06T06:49:50"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-20T07:12:41",
+            "ultima_respuesta": "2026-05-20T07:12:41"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Fomentar que el alumnado apoye a quien se queda aislado.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-02T15:41:58",
+            "ultima_respuesta": "2026-06-02T15:41:58"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-07T21:55:50",
+            "ultima_respuesta": "2026-06-07T21:55:50"
+        },
+        {
+            "instituto": "IES Almenara",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-12T08:17:31",
+            "ultima_respuesta": "2026-05-12T08:17:31"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-25T05:36:20",
+            "ultima_respuesta": "2026-09-25T05:36:20"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "5",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-25T23:11:27",
+            "ultima_respuesta": "2026-09-25T23:11:27"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "4",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-21T13:20:12",
+            "ultima_respuesta": "2026-09-21T13:20:12"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-28T22:51:46",
+            "ultima_respuesta": "2026-10-08T11:18:12"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-10-16T08:03:59",
+            "ultima_respuesta": "2026-10-16T08:03:59"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un tutor o tutora",
+            "total_respuestas": 3,
+            "primera_respuesta": "2026-09-21T09:22:36",
+            "ultima_respuesta": "2026-10-11T19:11:13"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-27T07:12:09",
+            "ultima_respuesta": "2026-10-14T13:51:39"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-10-08T14:49:24",
+            "ultima_respuesta": "2026-10-08T14:49:24"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "4",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-04-26T15:39:10",
+            "ultima_respuesta": "2026-05-01T18:11:27"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-10T18:15:19",
+            "ultima_respuesta": "2026-04-10T18:15:19"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-04-11T02:49:46",
+            "ultima_respuesta": "2026-04-30T09:14:20"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-08T05:41:26",
+            "ultima_respuesta": "2026-05-08T05:41:26"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-24T17:06:03",
+            "ultima_respuesta": "2026-04-24T17:06:03"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-10T18:10:49",
+            "ultima_respuesta": "2026-04-10T18:10:49"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "Al departamento de orientación",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-12T06:15:16",
+            "ultima_respuesta": "2026-04-12T06:15:16"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-04-28T11:50:38",
+            "ultima_respuesta": "2026-05-01T16:07:12"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-22T05:10:26",
+            "ultima_respuesta": "2026-04-22T05:10:26"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-06-11T14:00:22",
+            "ultima_respuesta": "2026-06-18T14:57:13"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "1",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-05T16:22:01",
+            "ultima_respuesta": "2026-06-05T16:22:01"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-05-31T14:13:45",
+            "ultima_respuesta": "2026-06-25T03:16:06"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-08T22:52:02",
+            "ultima_respuesta": "2026-06-08T22:52:02"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un compañero de confianza",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-05T04:21:47",
+            "ultima_respuesta": "2026-06-05T04:21:47"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "Al departamento de orientación",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-25T08:31:56",
+            "ultima_respuesta": "2026-06-25T08:31:56"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-05-26T22:05:17",
+            "ultima_respuesta": "2026-05-26T22:05:17"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Fomentar que el alumnado apoye a quien se queda aislado.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-06-04T15:10:14",
+            "ultima_respuesta": "2026-06-04T19:21:11"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Hablar en tutoría sobre el respeto y la convivencia.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-06-08T17:26:46",
+            "ultima_respuesta": "2026-06-08T17:26:46"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "1",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-06T04:44:50",
+            "ultima_respuesta": "2026-09-06T04:44:50"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "4",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-01T06:25:56",
+            "ultima_respuesta": "2026-09-01T06:25:56"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-02T22:07:07",
+            "ultima_respuesta": "2026-09-02T22:07:07"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-08-18T10:22:57",
+            "ultima_respuesta": "2026-08-22T08:20:59"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-28T03:56:28",
+            "ultima_respuesta": "2026-08-28T03:56:28"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-04T10:11:04",
+            "ultima_respuesta": "2026-09-04T10:11:04"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un tutor o tutora",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-17T18:12:11",
+            "ultima_respuesta": "2026-08-17T18:12:11"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-24T07:51:56",
+            "ultima_respuesta": "2026-08-24T07:51:56"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-01T22:02:40",
+            "ultima_respuesta": "2026-09-03T13:05:06"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Fomentar que el alumnado apoye a quien se queda aislado.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-28T02:54:46",
+            "ultima_respuesta": "2026-08-28T02:54:46"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "1",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-18T12:37:22",
+            "ultima_respuesta": "2026-04-18T12:37:22"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "5",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-20T15:10:14",
+            "ultima_respuesta": "2026-04-20T15:10:14"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-24T10:03:12",
+            "ultima_respuesta": "2026-03-24T10:03:12"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-03-24T14:11:20",
+            "ultima_respuesta": "2026-04-10T20:56:49"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-28T13:28:34",
+            "ultima_respuesta": "2026-03-28T13:28:34"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-03-24T18:05:02",
+            "ultima_respuesta": "2026-04-10T15:14:42"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un tutor o tutora",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-05T04:53:03",
+            "ultima_respuesta": "2026-04-05T04:53:03"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-07T16:23:07",
+            "ultima_respuesta": "2026-04-07T16:23:07"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-04-09T08:07:06",
+            "ultima_respuesta": "2026-04-09T08:07:06"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Hablar en tutoría sobre el respeto y la convivencia.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-03-29T18:56:38",
+            "ultima_respuesta": "2026-03-29T18:56:38"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "5",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-20T08:02:07",
+            "ultima_respuesta": "2026-09-20T13:06:34"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "3",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-23T22:57:06",
+            "ultima_respuesta": "2026-09-23T22:57:06"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 3,
+            "primera_respuesta": "2026-09-05T19:30:11",
+            "ultima_respuesta": "2026-09-28T18:16:58"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un familiar",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-16T01:51:25",
+            "ultima_respuesta": "2026-09-16T01:51:25"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un compañero de confianza",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-18T10:12:33",
+            "ultima_respuesta": "2026-09-18T10:12:33"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "No sabría a quién acudir",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-20T18:22:56",
+            "ultima_respuesta": "2026-09-20T18:22:56"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Hablar en tutoría sobre el respeto y la convivencia.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-13T08:00:22",
+            "ultima_respuesta": "2026-09-21T19:27:17"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-07T22:29:16",
+            "ultima_respuesta": "2026-09-07T22:29:16"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "5",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-09T00:32:44",
+            "ultima_respuesta": "2026-09-09T00:32:44"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "3",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-25T11:43:26",
+            "ultima_respuesta": "2026-09-25T11:43:26"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "2",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-01T19:16:14",
+            "ultima_respuesta": "2026-09-01T19:16:14"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-04T02:31:53",
+            "ultima_respuesta": "2026-09-23T17:09:24"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-20T17:36:03",
+            "ultima_respuesta": "2026-09-20T17:36:03"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un compañero de confianza",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-09-21T17:44:09",
+            "ultima_respuesta": "2026-09-25T22:17:11"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "Al departamento de orientación",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-09T23:42:29",
+            "ultima_respuesta": "2026-09-09T23:42:29"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Actuar antes cuando se producen burlas o insultos.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-26T05:26:33",
+            "ultima_respuesta": "2026-09-26T05:26:33"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-28T21:27:07",
+            "ultima_respuesta": "2026-09-28T21:27:07"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - diagnóstico inicial",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Disponer de un canal confidencial para pedir ayuda.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-03T17:51:35",
+            "ultima_respuesta": "2026-09-03T17:51:35"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "4",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-24T23:07:57",
+            "ultima_respuesta": "2026-08-24T23:07:57"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "3",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-24T10:29:31",
+            "ultima_respuesta": "2026-08-24T10:29:31"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Te sientes seguro o segura durante los recreos?",
+            "tipo_respuesta": "Escala 1-5",
+            "respuesta": "1",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-30T23:26:58",
+            "ultima_respuesta": "2026-08-30T23:26:58"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "Sí",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-08-21T12:57:02",
+            "ultima_respuesta": "2026-09-10T18:42:56"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Has observado burlas, insultos o amenazas repetidas hacia algún compañero?",
+            "tipo_respuesta": "Si/No",
+            "respuesta": "No",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-28T16:20:14",
+            "ultima_respuesta": "2026-08-28T16:20:14"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un tutor o tutora",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-03T05:12:21",
+            "ultima_respuesta": "2026-09-03T05:12:21"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "A un compañero de confianza",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-27T05:35:57",
+            "ultima_respuesta": "2026-08-27T05:35:57"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿A quién acudirías si sufrieras o presenciaras una situación de acoso?",
+            "tipo_respuesta": "Opción múltiple",
+            "respuesta": "Al departamento de orientación",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-08-17T14:07:29",
+            "ultima_respuesta": "2026-08-17T14:07:29"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Fomentar que el alumnado apoye a quien se queda aislado.",
+            "total_respuestas": 2,
+            "primera_respuesta": "2026-08-20T01:04:41",
+            "ultima_respuesta": "2026-08-21T12:37:19"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "encuesta": "Encuesta de convivencia - seguimiento",
+            "pregunta": "¿Qué medida ayudaría a mejorar la convivencia en tu clase?",
+            "tipo_respuesta": "Texto libre",
+            "respuesta": "Realizar más actividades para integrar a todo el grupo.",
+            "total_respuestas": 1,
+            "primera_respuesta": "2026-09-12T00:28:29",
+            "ultima_respuesta": "2026-09-12T00:28:29"
+        }
+    ]
+}

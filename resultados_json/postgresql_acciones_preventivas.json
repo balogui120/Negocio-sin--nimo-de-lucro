@@ -1,0 +1,171 @@
+{
+    "proyecto": "STOP BULLYING DATA",
+    "base_datos": "PostgreSQL",
+    "indicador": "Acciones preventivas por instituto, análisis y estado",
+    "importancia": "Permite evaluar el grado de ejecución de las medidas preventivas, distinguir acciones planificadas, en curso o completadas y detectar centros en los que conviene reforzar el seguimiento.",
+    "numero_de_grupos": 18,
+    "datos": [
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "tipo_analisis": "Clima escolar",
+            "estado_accion": "Completada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-11-27",
+            "ultima_fecha_fin": "2026-12-12"
+        },
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "tipo_analisis": "Clima escolar",
+            "estado_accion": "Planificada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-05-22",
+            "ultima_fecha_fin": "2026-06-06"
+        },
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Completada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-07-13",
+            "ultima_fecha_fin": "2026-07-28"
+        },
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Planificada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-08-18",
+            "ultima_fecha_fin": "2026-09-02"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "tipo_analisis": "Sociograma",
+            "estado_accion": "En curso",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-09-27",
+            "ultima_fecha_fin": "2026-10-12"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "tipo_analisis": "Sociograma",
+            "estado_accion": "Evaluada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-08-03",
+            "ultima_fecha_fin": "2026-08-18"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Evaluada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-05-31",
+            "ultima_fecha_fin": "2026-06-15"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Planificada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-10-03",
+            "ultima_fecha_fin": "2026-10-18"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "localidad": "Granada",
+            "tipo_analisis": "Clima escolar",
+            "estado_accion": "Planificada",
+            "total_acciones": 2,
+            "primera_fecha_inicio": "2026-03-04",
+            "ultima_fecha_fin": "2026-07-02"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "localidad": "Granada",
+            "tipo_analisis": "Sociograma",
+            "estado_accion": "En curso",
+            "total_acciones": 2,
+            "primera_fecha_inicio": "2026-05-13",
+            "ultima_fecha_fin": "2026-07-28"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "localidad": "Málaga",
+            "tipo_analisis": "Riesgo ciberacoso",
+            "estado_accion": "Completada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-07-23",
+            "ultima_fecha_fin": "2026-08-07"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "localidad": "Málaga",
+            "tipo_analisis": "Riesgo ciberacoso",
+            "estado_accion": "En curso",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-05-15",
+            "ultima_fecha_fin": "2026-05-30"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "localidad": "Málaga",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Completada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-06-26",
+            "ultima_fecha_fin": "2026-07-11"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "localidad": "Málaga",
+            "tipo_analisis": "Trimestral",
+            "estado_accion": "Evaluada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-11-17",
+            "ultima_fecha_fin": "2026-12-02"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "localidad": "Sevilla",
+            "tipo_analisis": "Clima escolar",
+            "estado_accion": "En curso",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-09-15",
+            "ultima_fecha_fin": "2026-09-30"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "localidad": "Sevilla",
+            "tipo_analisis": "Clima escolar",
+            "estado_accion": "Evaluada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-11-23",
+            "ultima_fecha_fin": "2026-12-08"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "localidad": "Sevilla",
+            "tipo_analisis": "Sociograma",
+            "estado_accion": "Completada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-06-19",
+            "ultima_fecha_fin": "2026-07-04"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "localidad": "Sevilla",
+            "tipo_analisis": "Sociograma",
+            "estado_accion": "Evaluada",
+            "total_acciones": 1,
+            "primera_fecha_inicio": "2026-11-04",
+            "ultima_fecha_fin": "2026-11-19"
+        }
+    ]
+}

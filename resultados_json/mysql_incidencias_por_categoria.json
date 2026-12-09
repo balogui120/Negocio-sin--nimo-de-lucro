@@ -1,0 +1,99 @@
+{
+    "proyecto": "STOP BULLYING DATA",
+    "base_datos": "MySQL",
+    "indicador": "Incidencias por instituto, categoría y estado",
+    "importancia": "Permite identificar las categorías de acoso más comunicadas en cada instituto, revisar prioridades y localizar incidencias que continúan pendientes o en seguimiento.",
+    "numero_de_grupos": 10,
+    "datos": [
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "categoria_acoso": "Acoso Verbal",
+            "estado_incidencia": "Cerrada",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-02-19T00:23:35"
+        },
+        {
+            "instituto": "IES Almenara",
+            "localidad": "Dos Hermanas",
+            "categoria_acoso": "Exclusión Social",
+            "estado_incidencia": "En investigación",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-09-30T05:01:07"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "categoria_acoso": "Acoso Físico",
+            "estado_incidencia": "Cerrada",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-02-16T08:41:09"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "categoria_acoso": "Acoso Verbal",
+            "estado_incidencia": "Cerrada",
+            "prioridad": "Baja",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-09-28T20:09:46"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "categoria_acoso": "Acoso Verbal",
+            "estado_incidencia": "En investigación",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-02-12T23:39:19"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "categoria_acoso": "Acoso Verbal",
+            "estado_incidencia": "Resuelta",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-06-28T05:34:24"
+        },
+        {
+            "instituto": "IES Guadalquivir",
+            "localidad": "Córdoba",
+            "categoria_acoso": "Intimidación",
+            "estado_incidencia": "Resuelta",
+            "prioridad": "Crítica",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-01-04T09:26:44"
+        },
+        {
+            "instituto": "IES Los Olivos",
+            "localidad": "Granada",
+            "categoria_acoso": "Exclusión Social",
+            "estado_incidencia": "Resuelta",
+            "prioridad": "Baja",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-05-21T22:24:10"
+        },
+        {
+            "instituto": "IES Mar Mediterráneo",
+            "localidad": "Málaga",
+            "categoria_acoso": "Acoso Físico",
+            "estado_incidencia": "Resuelta",
+            "prioridad": "Media",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-09-10T09:42:58"
+        },
+        {
+            "instituto": "IES Sierra de la Vega",
+            "localidad": "Sevilla",
+            "categoria_acoso": "Ciberacoso",
+            "estado_incidencia": "Pendiente",
+            "prioridad": "Alta",
+            "total_incidencias": 1,
+            "ultima_comunicacion": "2026-01-07T01:39:38"
+        }
+    ]
+}
